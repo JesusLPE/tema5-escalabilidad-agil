@@ -1,0 +1,97 @@
+{
+  "scope": "Simulador JavaScript; no API real, Pact, carga ni concurrencia distribuida",
+  "passed": 18,
+  "total": 18,
+  "results": [
+    {
+      "id": "PC-01",
+      "label": "v1 funciona antes del cambio",
+      "passed": true
+    },
+    {
+      "id": "PC-02",
+      "label": "El consumidor detecta la ruptura deliberada",
+      "passed": true
+    },
+    {
+      "id": "PC-03",
+      "label": "Coexistencia conserva contrato v1",
+      "passed": true
+    },
+    {
+      "id": "PC-04",
+      "label": "Coexistencia publica contrato v2",
+      "passed": true
+    },
+    {
+      "id": "PC-05",
+      "label": "Consumidor v2 rechaza proveedor solo v1",
+      "passed": true
+    },
+    {
+      "id": "PC-06",
+      "label": "Consumidor v1 rechaza proveedor solo v2",
+      "passed": true
+    },
+    {
+      "id": "PC-07",
+      "label": "Los tipos son obligatorios",
+      "passed": true
+    },
+    {
+      "id": "PF-01",
+      "label": "Confirmada autoriza el evento correcto",
+      "passed": true
+    },
+    {
+      "id": "PF-02",
+      "label": "Pendiente no autoriza",
+      "passed": true
+    },
+    {
+      "id": "PF-03",
+      "label": "Cancelada no autoriza",
+      "passed": true
+    },
+    {
+      "id": "PF-04",
+      "label": "El evento debe coincidir",
+      "passed": true
+    },
+    {
+      "id": "PF-05",
+      "label": "404 no autoriza",
+      "passed": true
+    },
+    {
+      "id": "PF-06",
+      "label": "503 no autoriza",
+      "passed": true
+    },
+    {
+      "id": "PF-07",
+      "label": "La inscripción consultada debe coincidir",
+      "passed": true
+    },
+    {
+      "id": "PF-08",
+      "label": "Segunda admisión bloqueada en la sesión",
+      "passed": true
+    },
+    {
+      "id": "G-01",
+      "label": "Consumidores antiguos bloquean el retiro",
+      "passed": true
+    },
+    {
+      "id": "G-02",
+      "label": "Pruebas o reversión pendientes bloquean retiro",
+      "passed": true
+    },
+    {
+      "id": "G-03",
+      "label": "Retiro habilitado con toda la evidencia",
+      "passed": true
+    }
+  ]
+}

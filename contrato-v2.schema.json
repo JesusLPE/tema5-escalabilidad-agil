@@ -1,0 +1,1 @@
+{"$schema":"https://json-schema.org/draft/2020-12/schema","title":"C-01 inscripción v2","type":"object","required":["inscripcionId","eventoId","estado"],"properties":{"inscripcionId":{"type":"string","minLength":1},"eventoId":{"type":"string","minLength":1},"estado":{"type":"string","enum":["PENDIENTE","CONFIRMADA","CANCELADA"]}}}
